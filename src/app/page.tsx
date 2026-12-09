@@ -19,9 +19,9 @@ const features = [
       "Drop a stream or video URL. Librarian downloads it securely on your computer, then our AI surfaces the moments most likely to go viral — no manual scrubbing.",
   },
   {
-    title: "Review & download",
+    title: "Review, download, or publish Shorts",
     body:
-      "Browse the candidate clips, pick the ones you want, and download polished vertical MP4s — ready to post to TikTok or anywhere else, on your schedule.",
+      "Browse the candidate clips, then download polished vertical MP4s or publish straight to YouTube Shorts from encyclipedia when your channel is connected — no download-and-reupload loop.",
   },
   {
     title: "Edit & recut in-browser",
@@ -67,14 +67,14 @@ const roadmap = [
       "From livestream platforms to uploaded video libraries and direct file uploads. If it has moments, we'll clip it.",
   },
   {
-    title: "One-click publishing",
+    title: "One-click publishing everywhere",
     body:
-      "Today you download your clips and post them yourself. Next: review, pick, and publish or schedule straight to TikTok from one queue — with retries and status, no manual upload.",
+      "YouTube Shorts publish from the dashboard is live when your channel is connected. Next: the same direct-from-platform flow for TikTok (review, pick, publish or schedule) — then Reels, X, and more from one queue.",
   },
   {
     title: "Every social platform as a destination",
     body:
-      "After TikTok publishing: Instagram Reels, Shorts, X, Facebook, and LinkedIn — publish or schedule from one queue.",
+      "After TikTok joins YouTube Shorts: Instagram Reels, X, Facebook, and LinkedIn — publish or schedule from one queue.",
   },
   {
     title: "Creator-tuned vision models",
@@ -101,6 +101,7 @@ const plans = [
       "Full clip library with recut & re-export",
       "Clips stored for 30 days",
       "Download every clip as a ready-to-post vertical MP4",
+      "Publish Shorts straight to YouTube when your channel is connected",
       "Required Librarian desktop companion included",
     ],
     highlighted: false,
@@ -144,7 +145,7 @@ const faqs: { q: string; a: string }[] = [
   },
   {
     q: "How do I get my clips out?",
-    a: "After a stream is processed, you review the candidate clips in your dashboard, pick the ones you like, and download them as ready-to-post vertical MP4s — then post to TikTok or anywhere else yourself. One-click publishing and scheduling straight from the dashboard is on the roadmap.",
+    a: "After a stream is processed, review candidates in your dashboard. Download vertical MP4s anytime, or publish straight to YouTube Shorts from encyclipedia when your YouTube channel is connected. TikTok and other destinations are next on the same direct-publish path.",
   },
   {
     q: "Can I cancel anytime?",
@@ -211,10 +212,10 @@ export default function Landing() {
           <p className="mt-6 text-base md:text-lg text-muted max-w-2xl mx-auto font-serif italic">
             Built for streamers. Paste a stream or video URL — encyclipedia.ai watches the whole stream,
             finds the moments worth clipping, and reframes them vertical. You review, pick your
-            favorites, and download them ready to post.
+            favorites, download, or publish Shorts straight from the dashboard.
           </p>
           <p className="mt-3 text-xs text-muted max-w-2xl mx-auto">
-            Every major streaming and video platform in, one-click publishing out.
+            Every major streaming and video platform in. YouTube Shorts publish out today; more destinations next.
           </p>
           <div className="mt-7 md:mt-8 flex items-center justify-center gap-3 flex-wrap">
             <a
